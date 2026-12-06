@@ -30,7 +30,7 @@ jobs:
                       echo "changed=false" >> "$GITHUB_OUTPUT"
                   fi
 
-            - name: Compile CV with Docker
+            - name: Compile CVs with Docker
               if: steps.cv-changed.outputs.changed == 'true'
               uses: addnab/docker-run-action@v3
               with:
@@ -39,13 +39,18 @@ jobs:
                   run: |
                       cd /data
                       pdflatex cv.tex
+                      pdflatex xyz.tex
 
-            - name: Download current CV
+            - name: Download current CVs
               if: steps.cv-changed.outputs.changed != 'true'
-              run: wget --no-cache -O ./cv/cv.pdf https://procyk.in/uploads/CV.pdf
+              run: |
+                  wget --no-cache -O ./cv/cv.pdf https://procyk.in/uploads/CV.pdf
+                  wget --no-cache -O ./cv/xyz.pdf https://procyk.in/uploads/XYZ.pdf
 
-            - name: Add CV to webpage sources
-              run: mv ./cv/cv.pdf ./static/uploads/CV.pdf
+            - name: Add CVs to webpage sources
+              run: |
+                  mv ./cv/cv.pdf ./static/uploads/CV.pdf
+                  mv ./cv/xyz.pdf ./static/uploads/XYZ.pdf
 
             - uses: actions/setup-go@v2
               with:
