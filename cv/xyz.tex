@@ -44,7 +44,7 @@
 \titleformat{\section}{
   \scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule]
-\titlespacing*{\section}{0pt}{7pt}{3.5pt}
+\titlespacing*{\section}{0pt}{6pt}{3pt}
 
 \pdfgentounicode=1
 
@@ -72,9 +72,9 @@
 
 \renewcommand{\labelitemii}{\raisebox{0.2ex}{\tiny\textbullet}}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=4.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeSubItemListStart}{\begingroup\resumeBodyFont\begin{itemize}[leftmargin=0in, label={}, itemsep=3pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]}
+\newcommand{\resumeSubItemListStart}{\begingroup\resumeBodyFont\begin{itemize}[leftmargin=0in, label={}, itemsep=2.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]}
 \newcommand{\resumeSubItemListEnd}{\end{itemize}\endgroup}
 \newcommand{\resumeItemListStart}{\begingroup\resumeBodyFont\begin{itemize}[leftmargin=0.13in, itemsep=1.5pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]}
 \newcommand{\resumeItemListEnd}{\end{itemize}\endgroup}
@@ -100,10 +100,10 @@
       {JetBrains}{Warsaw, Poland (Remote)}
       {Software Engineer -- Kotlin Multiplatform Tooling (promoted from Junior)}{Oct 2023 -- Present}
       \resumeItemListStart
-        \resumeItemPlain{Took \textbf{end-to-end ownership} of architecture and delivery for the \textbf{Kotlin Multiplatform New Project Wizard} (\href{https://kmp.jetbrains.com/}{kmp.jetbrains.com} \& IDE) and \textbf{Preflight Checks} diagnostics in IntelliJ IDEA and Android Studio -- powering plugins with \textbf{nearly 2.5M downloads} -- from authoring \textbf{technical documentation} and design specs to shipping backend \textbf{Ktor} services and IDE plugins.}
+        \resumeItemPlain{Took \textbf{end-to-end ownership} of architecture and delivery for the \textbf{Kotlin Multiplatform New Project Wizard} (\href{https://kmp.jetbrains.com/}{kmp.jetbrains.com} \& IDE) and \textbf{Preflight Checks} diagnostics in IntelliJ IDEA and Android Studio -- powering plugins with \textbf{nearly 2.5M downloads} -- from authoring \textbf{technical documentation} and design specs to shipping backend \textbf{Ktor} services, \textbf{Gradle} tooling, and IDE plugins.}
         \resumeItemPlain{Single-handedly integrated \textbf{Compose Hot Reload} and \textbf{Compose Multiplatform} IDE support into IntelliJ IDEA and Android Studio, eliminating full UI rebuilds and safeguarding releases via \textbf{Test-Driven Development (TDD)} and \textbf{TeamCity CI} integration tests.}
-        \resumeItemPlain{Engineered \textbf{open-source} IDE integrations and \textbf{Bazel} multiplatform build rules across \href{https://github.com/JetBrains/intellij-community/commits/master/?author=avan1235}{JetBrains/intellij-community}, \href{https://github.com/JetBrains/android/commits/master/?author=avan1235}{JetBrains/android}, and \href{https://github.com/JetBrains/rules_kotlin/commits/kmp/?author=avan1235}{JetBrains/rules\_kotlin}, cutting \textbf{Kotlin/Native} compile and link overhead via persistent workers, static caches, and Bzlmod lockfiles while enabling \textbf{iOS XCTest} and \textbf{Android} test runners.}
-        \resumeItemPlain{Resolved \textbf{200\texttt{+} publicly verified issues} (\href{https://youtrack.jetbrains.com/issues?q=state:\%20Verified\%20Assignee:\%20maciej.procyk}{YouTrack}) across distributed \textbf{Agile/Scrum} sprints via \textbf{cross-functional collaboration} with compiler, UX, and \textbf{Android Studio} engineering partners, raising quality through rigorous code reviews and \textbf{intern mentoring}.}
+        \resumeItemPlain{Engineered \textbf{open-source} Android/KMP plugin integrations and \textbf{Bazel} multiplatform build rules across \href{https://github.com/JetBrains/intellij-community/commits/master/?author=avan1235}{JetBrains/intellij-community}, \href{https://github.com/JetBrains/android/commits/master/?author=avan1235}{JetBrains/android}, and \href{https://github.com/JetBrains/rules_kotlin/commits/kmp/?author=avan1235}{JetBrains/rules\_kotlin}, cutting \textbf{Kotlin/Native} compile and link overhead via persistent workers, static caches, and Bzlmod lockfiles while enabling \textbf{iOS XCTest} and \textbf{Android} test runners.}
+        \resumeItemPlain{Resolved \textbf{200\texttt{+} publicly verified issues} (\href{https://youtrack.jetbrains.com/issues?q=state:\%20Verified\%20Assignee:\%20maciej.procyk}{YouTrack}) across distributed EU/US \textbf{Agile/Scrum} sprints via \textbf{cross-functional collaboration} with compiler, UX, and \textbf{Android Studio} partners, raising quality through rigorous code reviews and \textbf{intern mentoring}.}
         \resumeItemPlain{Created and published the \href{https://plugins.jetbrains.com/plugin/26070-zig}{Zig language plugin} for \textbf{JetBrains Fleet} (\textbf{nearly 2,000 installs} on JetBrains Marketplace) as an independent \textbf{20\% project}, delivering syntax highlighting and IDE frontend support.}
       \resumeItemListEnd
 
@@ -126,7 +126,7 @@
       {BigPicture (Appfire)}{Warsaw, Poland}
       {Junior Java Developer -- Infrastructure Team}{Aug 2020 -- Apr 2021}
       \resumeItemListStart
-        \resumeItemPlain{Engineered a \textbf{backend Metric Proxy} service in \textbf{Java} and \textbf{Spring} for an enterprise PPM platform (\textbf{5.4M\texttt{+} users} across \textbf{26,000\texttt{+} installations}), aggregating operational metrics across deployed services with \textbf{PostgreSQL}, \textbf{Docker}, \textbf{JUnit}, and \textbf{WireMock}.}
+        \resumeItemPlain{Engineered a \textbf{backend Metric Proxy} service in \textbf{Java} and \textbf{Spring} for an enterprise PPM platform (\textbf{5.4M\texttt{+} users} across \textbf{26,000\texttt{+} installations}), aggregating operational metrics across services with \textbf{PostgreSQL}, \textbf{Hibernate}, \textbf{Docker}, \textbf{JUnit}, and \textbf{WireMock}.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -154,11 +154,13 @@
 \section{Projects}
   \resumeSubItemListStart
     \resumeSubItem{\href{https://github.com/avan1235/savvry}{Savvry}}
-      {\textbf{Fullstack} collaborative shopping app (\textbf{Android} on \href{https://play.google.com/store/apps/details?id=in.procyk.bring}{Google Play}, \textbf{iOS}, \textbf{Desktop}, \textbf{Web}) with real-time sync via \textbf{Ktor WebSockets} \& \textbf{kotlinx-rpc}, \textbf{PostgreSQL} (\textbf{Exposed}), \textbf{LLM agents}, and \textbf{Testcontainers}/\textbf{Roborazzi} test suites.}
+      {\textbf{Fullstack} collaborative shopping app (\textbf{Android} on \href{https://play.google.com/store/apps/details?id=in.procyk.bring}{Google Play}, \textbf{iOS}, \textbf{Desktop}, \textbf{Web}) with real-time sync via \textbf{Ktor REST/WebSockets} \& \textbf{kotlinx-rpc}, \textbf{PostgreSQL} (\textbf{Exposed}), \textbf{LLM agents}, and \textbf{Testcontainers}/\textbf{Roborazzi} test suites.}
     \resumeSubItem{\href{https://github.com/avan1235/open-otp}{OpenOTP}}
       {\textbf{TOTP/HOTP} authenticator in \textbf{Compose Multiplatform} (\textbf{Android} on \href{https://play.google.com/store/apps/details?id=ml.dev.kotlin.openotp.OpenOtp}{Google Play}, \textbf{iOS}, \textbf{Desktop}, \textbf{Kotlin/Wasm} \href{https://open-otp.procyk.in}{Web}) with \textbf{biometric} storage, cloud backups, and QR scanning via self-authored \href{https://github.com/avan1235/compose-extensions}{Compose Extensions} (\textbf{Maven Central}).}
     \resumeSubItem{\href{https://github.com/avan1235/latte-compiler}{Latte Compiler}}
       {Optimizing native \textbf{x86} compiler in \textbf{Kotlin} for the Java-like Latte language, implementing \textbf{ANTLR} parsing, static analysis, optimizations, native assembly generation with a \textbf{C} runtime, and \textbf{GraalVM} native binaries.}
+    \resumeSubItem{\href{https://github.com/avan1235/kotlin-native-rust-interop}{Kotlin/Native \& Rust Interop}}
+      {\textbf{FFI} template statically linking \textbf{Rust} (\texttt{cbindgen} C ABI) with \textbf{Kotlin/Native} (\texttt{cinterop}) executables.}
   \resumeSubItemListEnd
 
 
@@ -170,7 +172,7 @@
     \resumeSubItem{Conference Speaker}
       {Presented \textit{``Getting the most out of shared code in Kotlin Multiplatform''} at \href{https://www.youtube.com/watch?v=QidYkw4nuFU}{TechMeetup Conf. 2025} and \textit{``Effective Kotlin Multiplatform''} at \href{https://talks.procyk.in/effective-kmp/}{KISS IT Conference} (University of Wroc\l{}aw).}
     \resumeSubItem{National Science Olympiads}
-      {1st Place in Poland, Technical Knowledge Olympiad (2018); Finalist, Physics Olympiad (2017).}
+      {1st \& 4th Place in Poland, Technical Knowledge Olympiad (2018, 2017); Finalist, Physics Olympiad (2017).}
   \resumeSubItemListEnd
 
 
@@ -178,10 +180,10 @@
 \section{Technical Skills}
   \begingroup\resumeBodyFont
   \begin{itemize}[leftmargin=0in, label={}, itemsep=2pt, topsep=1.5pt, parsep=0pt, partopsep=0pt]
-    \resumeItem{Languages}{Kotlin (JVM, Native, Wasm, Multiplatform), Java; \textit{Familiar:} Swift, Rust, Zig, Python, C, C\texttt{++}, Scala, Bash}
+    \resumeItem{Languages}{Kotlin (JVM, Native, Wasm, Multiplatform), Java; \textit{Familiar:} Swift, Rust, Zig, Python, C, C\texttt{++}, Scala, SQL, Bash}
     \resumeItem{Backend \& Mobile}{Ktor, Spring, Hibernate, Exposed, gRPC, Protobuf, WebSockets, Coroutines, Compose Multiplatform, Android SDK}
     \resumeItem{Infra, Data \& Build}{Bazel, Gradle, Maven, PostgreSQL, Redis, Docker, Linux, Nginx, TeamCity, GitHub Actions, Git}
-    \resumeItem{Compilers, AI \& QA}{IntelliJ SDK, Static Analysis (AST/PSI), Native FFI (JNI/cinterop), ANTLR, GraalVM, LLM Agents, TDD, JUnit~5, Testcontainers, WireMock, Roborazzi}
+    \resumeItem{Compilers, AI \& QA}{IntelliJ SDK, Static Analysis (AST/PSI), Native FFI (JNI/cinterop), ANTLR, GraalVM, LLM Agents, AI-Assisted Development (Claude, Codex, Gemini, Junie), TDD, JUnit~5, Testcontainers, WireMock, Roborazzi}
   \end{itemize}
   \endgroup
 
